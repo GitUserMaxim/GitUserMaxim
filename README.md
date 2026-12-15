@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Привет! Я Максим Райчук
 
-<!--
-**GitUserMaxim/GitUserMaxim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Начинающий PHP-разработчик**
 
-Here are some ideas to get you started:
+Изучаю backend-разработку и создаю учебные проекты на PHP.  
+Интересуюсь чистым кодом, архитектурой приложений и автоматизацией тестирования.  
+Открыт к стажировкам и junior-позициям.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### 📫 Контакты
+
+- 📧 **Email:** [raychukmaxim@gmail.com](mailto:raychukmaxim@gmail.com)  
+- 💬 **Телеграм:** [@RMaximR](https://t.me/RMaximR) 
+---
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GitUserMaxim&layout=compact)
+
+---
+
+> 💡 *Продолжаю учиться, развиваюсь как backend-разработчик и ищу возможности применить знания на практике.*
